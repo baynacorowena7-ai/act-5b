@@ -1,0 +1,24 @@
+1. Type of attack: Brute-force attack
+2. Why it’s suspicious: 135 failed logins in 2 minutes from one IP
+3. Immediate action: Block the IP and lock the account if needed
+4. Severity level: High
+5. Prevention: Enable Multi-Factor Authentication (MFA)
+
+
+-----BEGIN PGP MESSAGE-----
+
+hF4D01Li1rWPuyMSAQdAGtVkrAROnO+7VmYGjeR9CZz0UfeYdtmYZWEXkePdVH0w
+kObErIiEWByU6doNADKETrp4ODIiArbpPhg2kqrOuVB0sySYHC/lD3pnzkuh2PQW
+jE0FCQIDCAy/LpLW+HEX7gUBYw6F1eo7/YKXCdIxzTqudjcbu+1+FTSo0KS516LF
+v7oQfTN24lrMrma97WVUHCuq3vYpu3oIWE3mjMUuyNTA/AEJAhAQwigxEBW7AW3s
+Nuq5PGlxVE+JAwWjRRulbeD+3JNztJs5uYbmc6Qeg2XIU/vzQMCIDGfpm6ZPVZRd
+XHCpDZNpA5CYRd7/n80nL7aPP7XcauTSfBRcH8IkZr9b40uBhIN1W7UAldDD+HU4
+WZSWSuTNmw+rAvaTzjnYbIlt5y6sAq6ss2kBH0y0T7Ef4lWat1pvc1nFCu0yEzdQ
+NfBAo8F9NmVGbowkGkiyvvSerStuVc51ZsKVjL8/ZRqCCvFJoFHIKkZNH2ExrD/G
+MOyLZkTvjxktB9QlykugHmNiV9Nt3WCZ5tr2LIEWWOsREXGQ98CQxh3G5id1UiZS
+1ljO66KEWse3SYbEZ6pwglL07EB9HAl5puGSo34ck9sD7vQOoHAHNV4gvl+nEYMi
+B1ObxbSWIjGO9w4C2Anduxlh98T/pLpBHewj3UBkZjn8S0t/jLMrTwQrx2KET5ai
+TIwfQ2vicjxgGzg55M6RAIS1wHjLMHYG5iCqRSiPyrBxjWfS1OdnQmGLDUXwefp7
+XBV8a04/qlYxDJ/b+0sDx1FZCfkblUW+/OCE/Nh6ljC/IMfThrxFnr27zRZf2Q==
+=XwO9
+-----END PGP MESSAGE-----
